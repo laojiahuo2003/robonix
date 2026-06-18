@@ -12,8 +12,10 @@
 members = [
     "system/atlas",
     "system/executor",
+    "system/health_primitive",
     "system/liaison",
     "system/pilot",
+    "system/vitals",
     "tools/rbnx",
     "tools/codegen",
 ]

@@ -1,0 +1,23 @@
+[
+  {
+    "run_id": "28592611160",
+    "generated_on": "2026-07-02T13:29:13+00:00",
+    "title": "feat(vitals): Soma health stream ingestion, component-tree normalization, selector    threshold matching, and state-change push",
+    "event": "issue_comment",
+    "url": "runs/28592611160/"
+  },
+  {
+    "run_id": "28590809479",
+    "generated_on": "2026-07-02T12:58:27+00:00",
+    "title": "ci(webots): publish reports for direct runs",
+    "event": "push",
+    "url": "runs/28590809479/"
+  },
+  {
+    "run_id": "28589146391",
+    "generated_on": "2026-07-02T12:29:53+00:00",
+    "title": "ci(webots): add LLM-assisted report diagnostics",
+    "event": "push",
+    "url": "runs/28589146391/"
+  }
+]

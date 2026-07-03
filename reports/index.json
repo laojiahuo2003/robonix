@@ -1,7 +1,7 @@
 [
   {
     "run_id": "28642858825",
-    "generated_on": "2026-07-03T06:44:54+00:00",
+    "generated_on": "2026-07-03T14:44:54+08:00",
     "title": "ci(webots): restyle Pages report index",
     "result": "PASS",
     "score": "100",
@@ -15,7 +15,7 @@
   },
   {
     "run_id": "28641536006",
-    "generated_on": "2026-07-03T06:10:35+00:00",
+    "generated_on": "2026-07-03T14:10:35+08:00",
     "title": "ci(webots): clarify report generation step names",
     "result": "PASS",
     "score": "100",
@@ -29,7 +29,7 @@
   },
   {
     "run_id": "28640881724",
-    "generated_on": "2026-07-03T05:54:12+00:00",
+    "generated_on": "2026-07-03T13:54:12+08:00",
     "title": "ci(webots): fix Pages branch publishing checks",
     "result": "PASS",
     "score": "100",
@@ -43,7 +43,7 @@
   },
   {
     "run_id": "28640772513",
-    "generated_on": "2026-07-03T05:36:01+00:00",
+    "generated_on": "2026-07-03T13:36:01+08:00",
     "title": "28640772513",
     "result": "NO DATA",
     "score": "0",
@@ -57,7 +57,7 @@
   },
   {
     "run_id": "28592611160",
-    "generated_on": "2026-07-02T13:29:13+00:00",
+    "generated_on": "2026-07-02T21:29:13+08:00",
     "title": "feat(vitals): Soma health stream ingestion, component-tree normalization, selector    threshold matching, and state-change push",
     "result": "PASS",
     "score": "100",
@@ -71,7 +71,7 @@
   },
   {
     "run_id": "28590809479",
-    "generated_on": "2026-07-02T12:58:27+00:00",
+    "generated_on": "2026-07-02T20:58:27+08:00",
     "title": "ci(webots): publish reports for direct runs",
     "result": "PASS",
     "score": "100",
@@ -85,7 +85,7 @@
   },
   {
     "run_id": "28589146391",
-    "generated_on": "2026-07-02T12:29:53+00:00",
+    "generated_on": "2026-07-02T20:29:53+08:00",
     "title": "ci(webots): add LLM-assisted report diagnostics",
     "result": "PASS",
     "score": "100",

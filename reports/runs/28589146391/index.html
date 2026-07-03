@@ -92,6 +92,15 @@
     .card { border: 1px solid var(--line); border-radius: 0; min-width: 140px; padding: 8px 10px; }
     .card strong { color: var(--muted); display: block; font-size: 11px; margin-bottom: 6px; text-transform: uppercase; }
     .metric { font-size: 16px; font-weight: 700; }
+    .result-metric {
+      border: 1px solid currentColor;
+      display: inline-block;
+      font-family: var(--mono);
+      font-size: 12px;
+      padding: 2px 7px;
+    }
+    .result-metric.pass { background: var(--pass-bg); color: var(--pass-text); }
+    .result-metric.fail { background: var(--fail-bg); color: var(--fail-text); }
     .row-pass { background: var(--pass-bg); }
     .row-fail { background: var(--fail-bg); }
     .row-pass td { border-bottom-color: var(--pass-border); }
@@ -398,10 +407,10 @@
   <div class="report-nav"><a href="../../">ALL REPORTS &gt;&gt;</a></div>
   <p class="subtitle">Generated on 2026-07-02T12:29:53+00:00</p>
   <div class="summary">
-    <div class="card"><strong>Result</strong><span class="metric pass">PASS</span></div>
+    <div class="card"><strong>Result</strong><span class="metric result-metric pass">PASS</span></div>
     <div class="card"><strong>Scenarios</strong><span class="metric">14/14 passed</span></div>
     <div class="card"><strong>Failures</strong><span class="metric">0</span></div>
-    <div class="card"><strong>Pass rate</strong><span class="metric">1.0</span></div>
+    <div class="card"><strong>Score</strong><span class="metric">100</span></div>
   </div>
   <h2>LLM-Assisted Analysis</h2><section class="analysis-card analysis-available"><div class="analysis-title">All 14 Webots integration tests passed</div><p class="analysis-meta">Provider: deepseek · Model: deepseek-chat · Generated On: 2026-07-02T12:29:53+00:00 · Stage: success · Confidence: high</p><p>This commit adds LLM-assisted CI report diagnostics. All 14 scenarios (3 builtin, 7 cap, 4 flow) passed with 100% rate. The pipeline exercised camera/lidar snapshots, SLAM map saving, memory roundtrip, speech synthesis, voiceprint listing, exploration with timeout/cancel, fault recovery, object navigation, and patrol observe. No regressions detected.</p><h3>PR Changes</h3><ul><li>Adds LLM-assisted report diagnostics for CI</li><li>Introduces testing infrastructure (scenarios, report generation, fake VLM)</li><li>Adds system components: atlas, executor, pilot, liaison, scene, scribe</li><li>Adds services: memsearch, speech, voiceprint</li><li>Adds primitives: camera, chassis, lidar, audio</li><li>Adds tools: rbnx CLI, codegen, robonix-api</li><li>Adds Webots simulation environment with Tiago robot</li><li>Adds CI workflows for testing, bot, docs check, issue/PR triage</li></ul><h3>Test Result</h3><ul><li>14/14 scenarios passed: builtin (fault_recovery_builtin, file_roundtrip, run_command), cap (camera_snapshot, explore_smoke, lidar_snapshot, mapping_save, memory_roundtrip, scene_object_fixture, speech_speak, voiceprint_list), flow (fault_recovery, object_navigation, patrol_observe). All leaf calls succeeded as expected, including intentional failures (missing file, invalid args, explore timeout) that were correctly handled.</li></ul><h3>Suggested Fix</h3><ul><li>No fix needed. Monitor the scene-graph-LLM warnings in scene.log (fake VLM returns empty responses) — these are expected with the fake VLM but should be addressed when a real VLM is integrated.</li></ul><h3>Risks Or Watchouts</h3><ul><li>Scene graph LLM requests to fake VLM return empty responses (&quot;Expecting value: line 1 column 1&quot;) — expected but noisy</li><li>Explore skill timed out as designed (5s and 8s ceilings) — no issue</li><li>Voiceprint list returns &#x27;db not initialised&#x27; — expected for first run</li><li>Nav2 controller_server logged &#x27;Failed to make progress&#x27; during object_navigation but recovered successfully</li></ul><h3>Evidence</h3><table class="evidence-table"><thead><tr><th>Source</th><th>Line</th><th>Excerpt</th></tr></thead><tbody><tr><td><button class="link-button path-link" data-log-name="summary.json" onclick="openLogByName(this.dataset.logName)">summary.json</button></td><td class="number">5</td><td>&quot;failed&quot;: 0,</td></tr><tr><td><button class="link-button path-link" data-log-name="summary.json" onclick="openLogByName(this.dataset.logName)">summary.json</button></td><td class="number">51</td><td>&quot;id&quot;: &quot;missing_read&quot;,</td></tr><tr><td><button class="link-button path-link" data-log-name="summary.json" onclick="openLogByName(this.dataset.logName)">summary.json</button></td><td class="number">1113</td><td>&quot;error&quot;: &quot;mcp tool error: Error executing tool save: 1 validation error for saveArguments\ndata\n  Field required [type=missing, input_value={}, input_type=dict]&quot;</td></tr><tr><td><button class="link-button path-link" data-log-name="summary.json" onclick="openLogByName(this.dataset.logName)">summary.json</button></td><td class="number">574</td><td>&quot;output&quot;: &quot;{\n  \&quot;known\&quot;: true,\n  \&quot;state\&quot;: \&quot;TIMEOUT\&quot;,\n  \&quot;area_m2\&quot;: 0.9900000295042994,\n  \&quot;frontiers_left\&quot;: 1,\n  \&quot;elapsed_s\&quot;: 6.123993158340454,\n  \&quot;eta_s\&quot;: -1.0,\n  \&quot;detail\&quot;: \&quot;hit 5.0s ceiling\&quot;\n}&quot;</td></tr><tr><td><button class="link-button path-link" data-log-name="summary.json" onclick="openLogByName(this.dataset.logName)">summary.json</button></td><td class="number">1353</td><td>&quot;timeout_s&quot;: 8.0</td></tr></tbody></table></section>
   <h2>Run Metadata</h2>

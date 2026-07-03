@@ -92,6 +92,15 @@
     .card { border: 1px solid var(--line); border-radius: 0; min-width: 140px; padding: 8px 10px; }
     .card strong { color: var(--muted); display: block; font-size: 11px; margin-bottom: 6px; text-transform: uppercase; }
     .metric { font-size: 16px; font-weight: 700; }
+    .result-metric {
+      border: 1px solid currentColor;
+      display: inline-block;
+      font-family: var(--mono);
+      font-size: 12px;
+      padding: 2px 7px;
+    }
+    .result-metric.pass { background: var(--pass-bg); color: var(--pass-text); }
+    .result-metric.fail { background: var(--fail-bg); color: var(--fail-text); }
     .row-pass { background: var(--pass-bg); }
     .row-fail { background: var(--fail-bg); }
     .row-pass td { border-bottom-color: var(--pass-border); }
@@ -398,10 +407,10 @@
   <div class="report-nav"><a href="../../">ALL REPORTS &gt;&gt;</a></div>
   <p class="subtitle">Generated on 2026-07-02T13:29:13+00:00</p>
   <div class="summary">
-    <div class="card"><strong>Result</strong><span class="metric pass">PASS</span></div>
+    <div class="card"><strong>Result</strong><span class="metric result-metric pass">PASS</span></div>
     <div class="card"><strong>Scenarios</strong><span class="metric">14/14 passed</span></div>
     <div class="card"><strong>Failures</strong><span class="metric">0</span></div>
-    <div class="card"><strong>Pass rate</strong><span class="metric">1.0</span></div>
+    <div class="card"><strong>Score</strong><span class="metric">100</span></div>
   </div>
   <h2>LLM-Assisted Analysis</h2><section class="analysis-card analysis-available"><div class="analysis-title">✅ All 14 scenarios passed — new Vitals system added</div><p class="analysis-meta">Provider: deepseek · Model: deepseek-chat · Generated On: 2026-07-02T13:29:13+00:00 · Stage: success · Confidence: high</p><p>All 14 Webots integration scenarios passed (100% pass rate). This PR introduces the new `robonix-vitals` health monitoring system, including Soma health stream ingestion, component-tree normalization, threshold matching, and state-change push. The CI exercised existing capabilities (camera, lidar, explore, navigation, memory, speech, voiceprint, scene, executor builtins) and flow scenarios (fault recovery, object navigation, patrol observe). No regressions detected.</p><h3>PR Changes</h3><ul><li>Added new system/vitals crate with gRPC health monitoring services (GetVitals, StreamVitals)</li><li>Added Soma health stream ingestion (StreamHealth) with threshold evaluation rules</li><li>Added mock Soma server with 5 scenarios (normal, ramp, fault, toggle, mixed) for development</li><li>Added hardware bridge subprocess support for Piper (CAN) and Koch (Dynamixel) arms</li><li>Added new IDL messages: SomaHealthSnapshot, ComponentStatus, ActuatorState, FaultState, PowerSourceState, SafetyState, VitalsSnapshot, BodyHealth, ComponentHealth, PowerState</li><li>Added new capability contracts: robonix/service/vitals/get, robonix/service/vitals/stream, robonix/system/soma/get_health, robonix/system/soma/health, robonix/primitive/health/state, robonix/primitive/health/stream</li><li>Updated Cargo.toml workspace members and Makefile build targets to include system/vitals</li><li>Updated Cargo.lock with new dependencies (defmt, env_logger, jiff, proc-macro-error2, portable-atomic-util, robonix-vitals)</li><li>Updated docs subproject commit</li></ul><h3>Test Result</h3><ul><li>14/14 scenarios passed: builtin (fault_recovery_builtin, file_roundtrip, run_command), cap (camera_snapshot, explore_smoke, lidar_snapshot, mapping_save, memory_roundtrip, scene_object_fixture, speech_speak, voiceprint_list), flow (fault_recovery, object_navigation, patrol_observe). All leaf calls succeeded as expected, including expected failures (missing file, explore timeout, invalid memory save args).</li></ul><h3>Suggested Fix</h3><ul><li>No fix needed. Monitor the new Vitals system in future CI runs to ensure Soma ingestion and threshold evaluation work correctly with real hardware bridges.</li></ul><h3>Risks Or Watchouts</h3><ul><li>New Vitals system is not yet exercised in CI scenarios — no test covers the health monitoring pipeline</li><li>Hardware bridge subprocesses (piper_bridge.py, koch_bridge.py) require external SDKs not present in CI environment</li><li>Mock Soma scenarios are for development only; production behavior depends on real Soma implementation</li><li>TTL-based STALE detection is not yet implemented (noted in soma_ingest.rs TODO)</li></ul><h3>Evidence</h3><table class="evidence-table"><thead><tr><th>Source</th><th>Line</th><th>Excerpt</th></tr></thead><tbody><tr><td><button class="link-button path-link" data-log-name="summary.json" onclick="openLogByName(this.dataset.logName)">summary.json</button></td><td class="number">5</td><td>&quot;failed&quot;: 0,</td></tr><tr><td><button class="link-button path-link" data-log-name="summary.json" onclick="openLogByName(this.dataset.logName)">summary.json</button></td><td class="number">2</td><td>&quot;total&quot;: 14,</td></tr><tr><td><button class="link-button path-link" data-log-name="summary.json" onclick="openLogByName(this.dataset.logName)">summary.json</button></td><td class="number">4</td><td>&quot;rate&quot;: 1.0,</td></tr></tbody></table></section>
   <h2>Run Metadata</h2>

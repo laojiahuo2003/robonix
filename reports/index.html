@@ -8,6 +8,12 @@
     --muted: #4b5563;
     --line: #d1d5db;
     --head: #f3f4f6;
+    --pass-bg: #f0fdf4;
+    --pass-line: #bbf7d0;
+    --pass-text: #166534;
+    --fail-bg: #fef2f2;
+    --fail-line: #fecaca;
+    --fail-text: #991b1b;
     --panel: #ffffff;
     --sans: Arial, Helvetica, "Liberation Sans", sans-serif;
     --mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
@@ -28,31 +34,40 @@
   .card strong { color: var(--muted); display: block; font-size: 11px; margin-bottom: 6px; text-transform: uppercase; }
   .metric { font-size: 16px; font-weight: 700; }
   .table-scroll { overflow-x: auto; width: 100%; }
-  table { border-collapse: collapse; border-spacing: 0; border: 1px solid var(--line); margin-top: 12px; min-width: 980px; width: 100%; }
+  table { border-collapse: collapse; border-spacing: 0; border: 1px solid var(--line); margin-top: 12px; min-width: 1120px; width: 100%; }
   th, td { border-bottom: 1px solid var(--line); padding: 6px 8px; text-align: left; vertical-align: top; }
   th { background: var(--head); color: #374151; font-size: 11px; font-weight: 700; text-transform: uppercase; white-space: nowrap; }
   tr:last-child td { border-bottom: 0; }
+  .row-pass { background: var(--pass-bg); }
+  .row-pass td { border-bottom-color: var(--pass-line); }
+  .row-fail { background: var(--fail-bg); }
+  .row-fail td { border-bottom-color: var(--fail-line); }
   a { color: #1d4ed8; text-decoration: none; }
   a:hover { text-decoration: underline; }
   .mono { font-family: var(--mono); font-size: 11px; white-space: nowrap; }
+  .score { font-weight: 700; }
+  .result-badge { border: 1px solid currentColor; display: inline-block; font-family: var(--mono); font-size: 11px; font-weight: 700; padding: 2px 6px; }
+  .result-badge.pass { background: var(--pass-bg); color: var(--pass-text); }
+  .result-badge.fail { background: var(--fail-bg); color: var(--fail-text); }
 </style>
 <h1>Robonix Webots CI Reports</h1>
-<p class="subtitle">Reports are retained for 90 days. Generated on <span class="mono">2026-07-03T06:45:08+00:00</span>.</p>
+<p class="subtitle">Reports are retained for 90 days. Generated on <span class="mono">2026-07-03T06:48:53+00:00</span>.</p>
 <div class="summary">
   <div class="card"><strong>Total Reports</strong><div class="metric">7</div></div>
+  <div class="card"><strong>Passed Reports</strong><div class="metric">6</div></div>
   <div class="card"><strong>Retention</strong><div class="metric">90 days</div></div>
 </div>
 <div class="table-scroll">
 <table>
-  <thead><tr><th>Run</th><th>Title</th><th>Generated</th><th>Event</th><th>PR</th><th>Commit</th><th>Actor</th></tr></thead>
+  <thead><tr><th>Run</th><th>Result</th><th>Score</th><th>Scenarios</th><th>Title</th><th>Generated</th><th>Event</th><th>PR</th><th>Commit</th><th>Actor</th></tr></thead>
   <tbody>
-<tr><td class="mono"><a href="runs/28642858825/">28642858825</a></td><td>ci(webots): restyle Pages report index</td><td class="mono">2026-07-03T06:44:54+00:00</td><td class="mono">push</td><td class="mono">-</td><td class="mono">a861cd924bc0</td><td class="mono">enkerewpo</td></tr>
-<tr><td class="mono"><a href="runs/28641536006/">28641536006</a></td><td>ci(webots): clarify report generation step names</td><td class="mono">2026-07-03T06:10:35+00:00</td><td class="mono">push</td><td class="mono">-</td><td class="mono">6093e5a4e376</td><td class="mono">enkerewpo</td></tr>
-<tr><td class="mono"><a href="runs/28640881724/">28640881724</a></td><td>ci(webots): fix Pages branch publishing checks</td><td class="mono">2026-07-03T05:54:12+00:00</td><td class="mono">push</td><td class="mono">-</td><td class="mono">2f913752511d</td><td class="mono">enkerewpo</td></tr>
-<tr><td class="mono"><a href="runs/28640772513/">28640772513</a></td><td>28640772513</td><td class="mono">2026-07-03T05:36:01+00:00</td><td class="mono">push</td><td class="mono">-</td><td class="mono">-</td><td class="mono">enkerewpo</td></tr>
-<tr><td class="mono"><a href="runs/28592611160/">28592611160</a></td><td>feat(vitals): Soma health stream ingestion, component-tree normalization, selector    threshold matching, and state-change push</td><td class="mono">2026-07-02T13:29:13+00:00</td><td class="mono">issue_comment</td><td class="mono">#111</td><td class="mono">b705a3575d18</td><td class="mono">enkerewpo</td></tr>
-<tr><td class="mono"><a href="runs/28590809479/">28590809479</a></td><td>ci(webots): publish reports for direct runs</td><td class="mono">2026-07-02T12:58:27+00:00</td><td class="mono">push</td><td class="mono">-</td><td class="mono">192c1bce990e</td><td class="mono">enkerewpo</td></tr>
-<tr><td class="mono"><a href="runs/28589146391/">28589146391</a></td><td>ci(webots): add LLM-assisted report diagnostics</td><td class="mono">2026-07-02T12:29:53+00:00</td><td class="mono">push</td><td class="mono">-</td><td class="mono">0b50b24e295d</td><td class="mono">enkerewpo</td></tr>
+<tr class="row-pass"><td class="mono"><a href="runs/28642858825/">28642858825</a></td><td><span class="result-badge pass">PASS</span></td><td class="mono score">100</td><td class="mono">14/14</td><td>ci(webots): restyle Pages report index</td><td class="mono">2026-07-03T06:44:54+00:00</td><td class="mono">push</td><td class="mono">-</td><td class="mono">a861cd924bc0</td><td class="mono">enkerewpo</td></tr>
+<tr class="row-pass"><td class="mono"><a href="runs/28641536006/">28641536006</a></td><td><span class="result-badge pass">PASS</span></td><td class="mono score">100</td><td class="mono">14/14</td><td>ci(webots): clarify report generation step names</td><td class="mono">2026-07-03T06:10:35+00:00</td><td class="mono">push</td><td class="mono">-</td><td class="mono">6093e5a4e376</td><td class="mono">enkerewpo</td></tr>
+<tr class="row-pass"><td class="mono"><a href="runs/28640881724/">28640881724</a></td><td><span class="result-badge pass">PASS</span></td><td class="mono score">100</td><td class="mono">14/14</td><td>ci(webots): fix Pages branch publishing checks</td><td class="mono">2026-07-03T05:54:12+00:00</td><td class="mono">push</td><td class="mono">-</td><td class="mono">2f913752511d</td><td class="mono">enkerewpo</td></tr>
+<tr class="row-fail"><td class="mono"><a href="runs/28640772513/">28640772513</a></td><td><span class="result-badge fail">NO DATA</span></td><td class="mono score">0</td><td class="mono">0/0</td><td>28640772513</td><td class="mono">2026-07-03T05:36:01+00:00</td><td class="mono">push</td><td class="mono">-</td><td class="mono">-</td><td class="mono">enkerewpo</td></tr>
+<tr class="row-pass"><td class="mono"><a href="runs/28592611160/">28592611160</a></td><td><span class="result-badge pass">PASS</span></td><td class="mono score">100</td><td class="mono">14/14</td><td>feat(vitals): Soma health stream ingestion, component-tree normalization, selector    threshold matching, and state-change push</td><td class="mono">2026-07-02T13:29:13+00:00</td><td class="mono">issue_comment</td><td class="mono">#111</td><td class="mono">b705a3575d18</td><td class="mono">enkerewpo</td></tr>
+<tr class="row-pass"><td class="mono"><a href="runs/28590809479/">28590809479</a></td><td><span class="result-badge pass">PASS</span></td><td class="mono score">100</td><td class="mono">14/14</td><td>ci(webots): publish reports for direct runs</td><td class="mono">2026-07-02T12:58:27+00:00</td><td class="mono">push</td><td class="mono">-</td><td class="mono">192c1bce990e</td><td class="mono">enkerewpo</td></tr>
+<tr class="row-pass"><td class="mono"><a href="runs/28589146391/">28589146391</a></td><td><span class="result-badge pass">PASS</span></td><td class="mono score">100</td><td class="mono">14/14</td><td>ci(webots): add LLM-assisted report diagnostics</td><td class="mono">2026-07-02T12:29:53+00:00</td><td class="mono">push</td><td class="mono">-</td><td class="mono">0b50b24e295d</td><td class="mono">enkerewpo</td></tr>
   </tbody>
 </table>
 </div>

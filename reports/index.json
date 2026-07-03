@@ -1,5 +1,19 @@
 [
   {
+    "run_id": "28650699073",
+    "generated_on": "2026-07-03T17:35:20+08:00",
+    "title": "ci(webots): let bot commands and runs queue reliably",
+    "result": "FAIL",
+    "score": "93",
+    "scenarios": "13/14",
+    "event": "push",
+    "workflow": "Webots Integration Tests",
+    "actor": "enkerewpo",
+    "commit": "d93eef1aa71fea03513b50d24a3cd786da72a1fc",
+    "pr_number": "",
+    "url": "runs/28650699073/"
+  },
+  {
     "run_id": "28582396722",
     "generated_on": "2026-07-03T17:25:05+08:00",
     "title": "feat(executor): stop_plan_at \u2014 cancel an RTDL plan at a given op",

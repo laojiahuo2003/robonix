@@ -1,5 +1,19 @@
 [
   {
+    "run_id": "28656264814",
+    "generated_on": "2026-07-03T19:16:04+08:00",
+    "title": "ci(webots): restore workflow Pages deployment",
+    "result": "PASS",
+    "score": "100",
+    "scenarios": "14/14",
+    "event": "push",
+    "workflow": "Webots Integration Tests",
+    "actor": "enkerewpo",
+    "commit": "76cf87965264a7efedd66cc724bf82eea15f0875",
+    "pr_number": "",
+    "url": "runs/28656264814/"
+  },
+  {
     "run_id": "28654322208",
     "generated_on": "2026-07-03T18:43:19+08:00",
     "title": "ci(webots): retry scene readiness before object navigation",

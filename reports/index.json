@@ -1,5 +1,19 @@
 [
   {
+    "run_id": "28582396722",
+    "generated_on": "2026-07-03T17:25:05+08:00",
+    "title": "feat(executor): stop_plan_at \u2014 cancel an RTDL plan at a given op",
+    "result": "PASS",
+    "score": "100",
+    "scenarios": "14/14",
+    "event": "issue_comment",
+    "workflow": "Robonix CI Bot",
+    "actor": "enkerewpo",
+    "commit": "3ab30c2a017f7fa29545c260bab5b386caba2701",
+    "pr_number": "110",
+    "url": "runs/28582396722/"
+  },
+  {
     "run_id": "28649766189",
     "generated_on": "2026-07-03T17:20:44+08:00",
     "title": "ci(webots): stabilize report publishing and quickstart",

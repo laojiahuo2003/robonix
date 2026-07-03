@@ -1,5 +1,19 @@
 [
   {
+    "run_id": "28650489729",
+    "generated_on": "2026-07-03T17:37:58+08:00",
+    "title": "docs(testing): document local Webots scenario runs",
+    "result": "NO DATA",
+    "score": "0",
+    "scenarios": "0/0",
+    "event": "push",
+    "workflow": "Webots Integration Tests",
+    "actor": "enkerewpo",
+    "commit": "c890ff18cc73720aa7cb63e439676a5d588730d2",
+    "pr_number": "",
+    "url": "runs/28650489729/"
+  },
+  {
     "run_id": "28650699073",
     "generated_on": "2026-07-03T17:35:20+08:00",
     "title": "ci(webots): let bot commands and runs queue reliably",

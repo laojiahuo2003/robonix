@@ -1,5 +1,16 @@
 [
   {
+    "run_id": "28642858825",
+    "generated_on": "2026-07-03T06:44:54+00:00",
+    "title": "ci(webots): restyle Pages report index",
+    "event": "push",
+    "workflow": "Webots Integration Tests",
+    "actor": "enkerewpo",
+    "commit": "a861cd924bc00e1c1f9f036e572b106712263a84",
+    "pr_number": "",
+    "url": "runs/28642858825/"
+  },
+  {
     "run_id": "28641536006",
     "generated_on": "2026-07-03T06:10:35+00:00",
     "title": "ci(webots): clarify report generation step names",

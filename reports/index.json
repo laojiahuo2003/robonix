@@ -1,5 +1,12 @@
 [
   {
+    "run_id": "28641536006",
+    "generated_on": "2026-07-03T06:10:35+00:00",
+    "title": "ci(webots): clarify report generation step names",
+    "event": "push",
+    "url": "runs/28641536006/"
+  },
+  {
     "run_id": "28640881724",
     "generated_on": "2026-07-03T05:54:12+00:00",
     "title": "ci(webots): fix Pages branch publishing checks",

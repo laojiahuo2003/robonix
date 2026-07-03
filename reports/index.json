@@ -1,5 +1,12 @@
 [
   {
+    "run_id": "28640772513",
+    "generated_on": "2026-07-03T05:36:01+00:00",
+    "title": "28640772513",
+    "event": "push",
+    "url": "runs/28640772513/"
+  },
+  {
     "run_id": "28592611160",
     "generated_on": "2026-07-02T13:29:13+00:00",
     "title": "feat(vitals): Soma health stream ingestion, component-tree normalization, selector    threshold matching, and state-change push",

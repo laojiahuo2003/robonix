@@ -4,6 +4,10 @@
     "generated_on": "2026-07-03T06:10:35+00:00",
     "title": "ci(webots): clarify report generation step names",
     "event": "push",
+    "workflow": "Webots Integration Tests",
+    "actor": "enkerewpo",
+    "commit": "6093e5a4e376fa720556ee92d422f932eb4c7869",
+    "pr_number": "",
     "url": "runs/28641536006/"
   },
   {
@@ -11,6 +15,10 @@
     "generated_on": "2026-07-03T05:54:12+00:00",
     "title": "ci(webots): fix Pages branch publishing checks",
     "event": "push",
+    "workflow": "Webots Integration Tests",
+    "actor": "enkerewpo",
+    "commit": "2f913752511d75c3a5d23f5af09d1c688406b46c",
+    "pr_number": "",
     "url": "runs/28640881724/"
   },
   {
@@ -18,6 +26,10 @@
     "generated_on": "2026-07-03T05:36:01+00:00",
     "title": "28640772513",
     "event": "push",
+    "workflow": "Webots Integration Tests",
+    "actor": "enkerewpo",
+    "commit": "",
+    "pr_number": "",
     "url": "runs/28640772513/"
   },
   {
@@ -25,6 +37,10 @@
     "generated_on": "2026-07-02T13:29:13+00:00",
     "title": "feat(vitals): Soma health stream ingestion, component-tree normalization, selector    threshold matching, and state-change push",
     "event": "issue_comment",
+    "workflow": "Robonix CI Bot",
+    "actor": "enkerewpo",
+    "commit": "b705a3575d18c1ef2be575ad1b44235b3dfaeb35",
+    "pr_number": "111",
     "url": "runs/28592611160/"
   },
   {
@@ -32,6 +48,10 @@
     "generated_on": "2026-07-02T12:58:27+00:00",
     "title": "ci(webots): publish reports for direct runs",
     "event": "push",
+    "workflow": "Webots Integration Tests",
+    "actor": "enkerewpo",
+    "commit": "192c1bce990e8edcd5f27725a2a733ca5c732d06",
+    "pr_number": "",
     "url": "runs/28590809479/"
   },
   {
@@ -39,6 +59,10 @@
     "generated_on": "2026-07-02T12:29:53+00:00",
     "title": "ci(webots): add LLM-assisted report diagnostics",
     "event": "push",
+    "workflow": "Webots Integration Tests",
+    "actor": "enkerewpo",
+    "commit": "0b50b24e295d219644922993aa15611c7ae9ac82",
+    "pr_number": "",
     "url": "runs/28589146391/"
   }
 ]

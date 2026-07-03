@@ -1,5 +1,19 @@
 [
   {
+    "run_id": "28658659882",
+    "generated_on": "2026-07-03T20:05:23+08:00",
+    "title": "ci(webots): use stable Pages deploy actions",
+    "result": "PASS",
+    "score": "100",
+    "scenarios": "14/14",
+    "event": "push",
+    "workflow": "Webots Integration Tests",
+    "actor": "enkerewpo",
+    "commit": "a04150331358cca635032be956b754631ffdc845",
+    "pr_number": "",
+    "url": "runs/28658659882/"
+  },
+  {
     "run_id": "28657697928",
     "generated_on": "2026-07-03T19:46:54+08:00",
     "title": "ci(webots): use unique Pages artifacts per attempt",

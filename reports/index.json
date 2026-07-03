@@ -1,5 +1,19 @@
 [
   {
+    "run_id": "28645544100",
+    "generated_on": "2026-07-03T15:45:51+08:00",
+    "title": "ci(webots): render metadata timestamps in Beijing time",
+    "result": "PASS",
+    "score": "100",
+    "scenarios": "14/14",
+    "event": "push",
+    "workflow": "Webots Integration Tests",
+    "actor": "enkerewpo",
+    "commit": "4a6a4c090571d8d9697836aca2f3f2b9bb025aee",
+    "pr_number": "",
+    "url": "runs/28645544100/"
+  },
+  {
     "run_id": "28644679086",
     "generated_on": "2026-07-03T15:26:59+08:00",
     "title": "ci(webots): harden report styling and scene weight cache",

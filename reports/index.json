@@ -1,5 +1,19 @@
 [
   {
+    "run_id": "28657697928",
+    "generated_on": "2026-07-03T19:46:54+08:00",
+    "title": "ci(webots): use unique Pages artifacts per attempt",
+    "result": "PASS",
+    "score": "100",
+    "scenarios": "14/14",
+    "event": "push",
+    "workflow": "Webots Integration Tests",
+    "actor": "enkerewpo",
+    "commit": "aaf22d94793ae2cb16ef3535bda9bd3deb421535",
+    "pr_number": "",
+    "url": "runs/28657697928/"
+  },
+  {
     "run_id": "28656264814",
     "generated_on": "2026-07-03T19:16:04+08:00",
     "title": "ci(webots): restore workflow Pages deployment",

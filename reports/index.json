@@ -1,5 +1,19 @@
 [
   {
+    "run_id": "28643306701",
+    "generated_on": "2026-07-03T15:11:01+08:00",
+    "title": "ci(webots): link reports back to index",
+    "result": "PASS",
+    "score": "100",
+    "scenarios": "14/14",
+    "event": "push",
+    "workflow": "Webots Integration Tests",
+    "actor": "enkerewpo",
+    "commit": "30388ddf1df3f9fa576e5fb338f025de5fe11159",
+    "pr_number": "",
+    "url": "runs/28643306701/"
+  },
+  {
     "run_id": "28642858825",
     "generated_on": "2026-07-03T14:44:54+08:00",
     "title": "ci(webots): restyle Pages report index",

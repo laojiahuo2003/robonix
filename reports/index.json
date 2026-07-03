@@ -1,5 +1,19 @@
 [
   {
+    "run_id": "28659072549",
+    "generated_on": "2026-07-03T20:21:14+08:00",
+    "title": "feat(executor): stop_plan_at \u2014 cancel an RTDL plan at a given op",
+    "result": "PASS",
+    "score": "100",
+    "scenarios": "15/15",
+    "event": "issue_comment",
+    "workflow": "Robonix CI Bot",
+    "actor": "KouweiLee",
+    "commit": "b2967832e6fbb15bb25a7fe63685d24e23cf1e1c",
+    "pr_number": "110",
+    "url": "runs/28659072549/"
+  },
+  {
     "run_id": "28658659882",
     "generated_on": "2026-07-03T20:05:23+08:00",
     "title": "ci(webots): use stable Pages deploy actions",

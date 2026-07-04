@@ -1,5 +1,19 @@
 [
   {
+    "run_id": "28711614044",
+    "generated_on": "2026-07-05T00:28:24+08:00",
+    "title": "feat(memory): extend memory with causal knowledge graph model",
+    "result": "FAIL",
+    "score": "93",
+    "scenarios": "14/15",
+    "event": "issue_comment",
+    "workflow": "Robonix CI Bot",
+    "actor": "enkerewpo",
+    "commit": "06f582c15d6f95eadfbc257615bf64923c7058e1",
+    "pr_number": "121",
+    "url": "runs/28711614044/"
+  },
+  {
     "run_id": "28711577100",
     "generated_on": "2026-07-05T00:09:40+08:00",
     "title": "Merge pull request #109 from syswonder/dev-soma",

@@ -1,5 +1,19 @@
 [
   {
+    "run_id": "28714947294",
+    "generated_on": "2026-07-05T02:17:08+08:00",
+    "title": "Merge pull request #115 from syswonder/feat/remote-voice-liaison-demo",
+    "result": "PASS",
+    "score": "100",
+    "scenarios": "15/15",
+    "event": "push",
+    "workflow": "Webots Integration Tests",
+    "actor": "enkerewpo",
+    "commit": "f826c75e516b87ff0bfa577af2cb05d0851a5900",
+    "pr_number": "",
+    "url": "runs/28714947294/"
+  },
+  {
     "run_id": "28711614044",
     "generated_on": "2026-07-05T00:28:24+08:00",
     "title": "feat(memory): extend memory with causal knowledge graph model",

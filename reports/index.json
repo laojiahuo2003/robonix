@@ -1,5 +1,19 @@
 [
   {
+    "run_id": "28701732472",
+    "generated_on": "2026-07-04T17:41:42+08:00",
+    "title": "feat: add soma subsystem",
+    "result": "NO DATA",
+    "score": "0",
+    "scenarios": "0/0",
+    "event": "issue_comment",
+    "workflow": "Robonix CI Bot",
+    "actor": "enkerewpo",
+    "commit": "bb64dbb5fb2640a986a281bb77a395e095621f1b",
+    "pr_number": "109",
+    "url": "runs/28701732472/"
+  },
+  {
     "run_id": "28699197783",
     "generated_on": "2026-07-04T15:46:36+08:00",
     "title": "Merge pull request #120 from syswonder/codex/contract-descriptions-docs",

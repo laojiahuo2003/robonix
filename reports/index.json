@@ -1,5 +1,19 @@
 [
   {
+    "run_id": "28709120738",
+    "generated_on": "2026-07-04T22:44:54+08:00",
+    "title": "feat: add soma subsystem",
+    "result": "NO DATA",
+    "score": "0",
+    "scenarios": "0/0",
+    "event": "issue_comment",
+    "workflow": "Robonix CI Bot",
+    "actor": "lhw2002426",
+    "commit": "cd0485522c2cefaa6c4ff37c4025f7c672233bf6",
+    "pr_number": "109",
+    "url": "runs/28709120738/"
+  },
+  {
     "run_id": "28701732472",
     "generated_on": "2026-07-04T17:41:42+08:00",
     "title": "feat: add soma subsystem",

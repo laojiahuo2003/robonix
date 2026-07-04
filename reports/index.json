@@ -1,5 +1,19 @@
 [
   {
+    "run_id": "28711577100",
+    "generated_on": "2026-07-05T00:09:40+08:00",
+    "title": "Merge pull request #109 from syswonder/dev-soma",
+    "result": "PASS",
+    "score": "100",
+    "scenarios": "15/15",
+    "event": "push",
+    "workflow": "Webots Integration Tests",
+    "actor": "enkerewpo",
+    "commit": "217594a02a709a4d246a9f482b1d286d7c4a080d",
+    "pr_number": "",
+    "url": "runs/28711577100/"
+  },
+  {
     "run_id": "28710430981",
     "generated_on": "2026-07-04T23:29:00+08:00",
     "title": "feat: add soma subsystem",

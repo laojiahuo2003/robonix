@@ -1,5 +1,19 @@
 [
   {
+    "run_id": "28741544436",
+    "generated_on": "2026-07-05T21:10:41+08:00",
+    "title": "Merge pull request #116 from HeartLinked/dev-sc-rebase",
+    "result": "PASS",
+    "score": "100",
+    "scenarios": "15/15",
+    "event": "push",
+    "workflow": "Webots Integration Tests",
+    "actor": "enkerewpo",
+    "commit": "dda7acdbeb0fcb2c484cd8dcb1b8dc4d82fda4ae",
+    "pr_number": "",
+    "url": "runs/28741544436/"
+  },
+  {
     "run_id": "28741371523",
     "generated_on": "2026-07-05T21:02:50+08:00",
     "title": "ci(webots): keep PR publish check required-success",

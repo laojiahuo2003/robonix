@@ -1,5 +1,19 @@
 [
   {
+    "run_id": "28738902529",
+    "generated_on": "2026-07-05T19:18:32+08:00",
+    "title": "28738902529",
+    "result": "NO DATA",
+    "score": "0",
+    "scenarios": "0/0",
+    "event": "push",
+    "workflow": "Webots Integration Tests",
+    "actor": "enkerewpo",
+    "commit": "",
+    "pr_number": "",
+    "url": "runs/28738902529/"
+  },
+  {
     "run_id": "28738544451",
     "generated_on": "2026-07-05T19:07:53+08:00",
     "title": "feat(scene): VLM-primary scene graph + stable object identity",

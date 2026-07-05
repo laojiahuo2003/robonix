@@ -1,5 +1,19 @@
 [
   {
+    "run_id": "28738990838",
+    "generated_on": "2026-07-05T19:26:58+08:00",
+    "title": "ci(webots): keep push checkouts shallow",
+    "result": "PASS",
+    "score": "100",
+    "scenarios": "15/15",
+    "event": "push",
+    "workflow": "Webots Integration Tests",
+    "actor": "enkerewpo",
+    "commit": "ad061ae7c18a212573cf237a8c8d8088a6101378",
+    "pr_number": "",
+    "url": "runs/28738990838/"
+  },
+  {
     "run_id": "28738902529",
     "generated_on": "2026-07-05T19:18:32+08:00",
     "title": "28738902529",

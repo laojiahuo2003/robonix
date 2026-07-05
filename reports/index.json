@@ -1,5 +1,19 @@
 [
   {
+    "run_id": "28735351270",
+    "generated_on": "2026-07-05T17:03:09+08:00",
+    "title": "ci(webots): prewarm scene CLIP weights before start",
+    "result": "NO DATA",
+    "score": "0",
+    "scenarios": "0/0",
+    "event": "push",
+    "workflow": "Webots Integration Tests",
+    "actor": "enkerewpo",
+    "commit": "27f99f8fde74c8f2e5de4ba38cc5242e8930ac4d",
+    "pr_number": "",
+    "url": "runs/28735351270/"
+  },
+  {
     "run_id": "28732991332",
     "generated_on": "2026-07-05T15:37:14+08:00",
     "title": "docs(system): align README files with current runtime",

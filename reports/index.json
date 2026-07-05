@@ -1,5 +1,19 @@
 [
   {
+    "run_id": "28739679738",
+    "generated_on": "2026-07-05T19:55:45+08:00",
+    "title": "ci(webots): scan current tree for secrets",
+    "result": "PASS",
+    "score": "100",
+    "scenarios": "15/15",
+    "event": "push",
+    "workflow": "Webots Integration Tests",
+    "actor": "enkerewpo",
+    "commit": "b4dc74732864ae34750b888b611bab04f9e35c27",
+    "pr_number": "",
+    "url": "runs/28739679738/"
+  },
+  {
     "run_id": "28739456289",
     "generated_on": "2026-07-05T19:47:05+08:00",
     "title": "ci(webots): fetch full history for ChatOps PR merges",

@@ -1,5 +1,19 @@
 [
   {
+    "run_id": "28739482292",
+    "generated_on": "2026-07-05T19:43:25+08:00",
+    "title": "feat(scene): VLM-primary scene graph + stable object identity",
+    "result": "NO DATA",
+    "score": "0",
+    "scenarios": "0/0",
+    "event": "issue_comment",
+    "workflow": "Robonix CI Bot",
+    "actor": "enkerewpo",
+    "commit": "",
+    "pr_number": "116",
+    "url": "runs/28739482292/"
+  },
+  {
     "run_id": "28739254603",
     "generated_on": "2026-07-05T19:29:47+08:00",
     "title": "feat(scene): VLM-primary scene graph + stable object identity",

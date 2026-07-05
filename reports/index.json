@@ -1,5 +1,19 @@
 [
   {
+    "run_id": "28744681450",
+    "generated_on": "2026-07-05T23:01:54+08:00",
+    "title": "ci(webots): restrict trusted test triggers",
+    "result": "PASS",
+    "score": "100",
+    "scenarios": "15/15",
+    "event": "push",
+    "workflow": "Webots Integration Tests",
+    "actor": "enkerewpo",
+    "commit": "3dd2270ad6caebf6fd0c8648852a9cf1dc014daa",
+    "pr_number": "",
+    "url": "runs/28744681450/"
+  },
+  {
     "run_id": "28744402459",
     "generated_on": "2026-07-05T22:52:31+08:00",
     "title": "ci(webots): do not enter pages environment for PR checks",

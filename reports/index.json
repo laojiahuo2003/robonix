@@ -1,5 +1,19 @@
 [
   {
+    "run_id": "28740001340",
+    "generated_on": "2026-07-05T20:07:52+08:00",
+    "title": "ci(webots): make ChatOps PR testing deterministic",
+    "result": "PASS",
+    "score": "100",
+    "scenarios": "15/15",
+    "event": "push",
+    "workflow": "Webots Integration Tests",
+    "actor": "enkerewpo",
+    "commit": "129ff5146975943bdece22e70c0e99b6cf0cb32f",
+    "pr_number": "",
+    "url": "runs/28740001340/"
+  },
+  {
     "run_id": "28739679738",
     "generated_on": "2026-07-05T19:55:45+08:00",
     "title": "ci(webots): scan current tree for secrets",

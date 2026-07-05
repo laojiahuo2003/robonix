@@ -1,5 +1,19 @@
 [
   {
+    "run_id": "28739456289",
+    "generated_on": "2026-07-05T19:47:05+08:00",
+    "title": "ci(webots): fetch full history for ChatOps PR merges",
+    "result": "NO DATA",
+    "score": "0",
+    "scenarios": "0/0",
+    "event": "push",
+    "workflow": "Webots Integration Tests",
+    "actor": "enkerewpo",
+    "commit": "ffa3be0cd3d2f2447bc3bda59c2dc0568447a7fc",
+    "pr_number": "",
+    "url": "runs/28739456289/"
+  },
+  {
     "run_id": "28739482292",
     "generated_on": "2026-07-05T19:43:25+08:00",
     "title": "feat(scene): VLM-primary scene graph + stable object identity",

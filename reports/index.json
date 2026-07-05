@@ -1,5 +1,19 @@
 [
   {
+    "run_id": "28738544451",
+    "generated_on": "2026-07-05T19:07:53+08:00",
+    "title": "feat(scene): VLM-primary scene graph + stable object identity",
+    "result": "NO DATA",
+    "score": "0",
+    "scenarios": "0/0",
+    "event": "issue_comment",
+    "workflow": "Robonix CI Bot",
+    "actor": "enkerewpo",
+    "commit": "630e367bbb3212a5948ce60dbe5e5a207f00ebb7",
+    "pr_number": "116",
+    "url": "runs/28738544451/"
+  },
+  {
     "run_id": "28738193899",
     "generated_on": "2026-07-05T18:55:25+08:00",
     "title": "ci(webots): tighten scenario assertions and report viewer",

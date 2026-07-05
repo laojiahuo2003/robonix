@@ -1,5 +1,19 @@
 [
   {
+    "run_id": "28740374466",
+    "generated_on": "2026-07-05T20:15:48+08:00",
+    "title": "feat(scene): VLM-primary scene graph + stable object identity",
+    "result": "NO DATA",
+    "score": "0",
+    "scenarios": "0/0",
+    "event": "issue_comment",
+    "workflow": "Robonix CI Bot",
+    "actor": "enkerewpo",
+    "commit": "e4a978359aa9ff849449fd7296a5e5abc050f42b",
+    "pr_number": "116",
+    "url": "runs/28740374466/"
+  },
+  {
     "run_id": "28740001340",
     "generated_on": "2026-07-05T20:07:52+08:00",
     "title": "ci(webots): make ChatOps PR testing deterministic",

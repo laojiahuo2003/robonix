@@ -1,5 +1,19 @@
 [
   {
+    "run_id": "28744402459",
+    "generated_on": "2026-07-05T22:52:31+08:00",
+    "title": "ci(webots): do not enter pages environment for PR checks",
+    "result": "PASS",
+    "score": "100",
+    "scenarios": "15/15",
+    "event": "push",
+    "workflow": "Webots Integration Tests",
+    "actor": "enkerewpo",
+    "commit": "a58fd7485256da37532db616eab2d006d1b5c263",
+    "pr_number": "",
+    "url": "runs/28744402459/"
+  },
+  {
     "run_id": "28741544436",
     "generated_on": "2026-07-05T21:10:41+08:00",
     "title": "Merge pull request #116 from HeartLinked/dev-sc-rebase",

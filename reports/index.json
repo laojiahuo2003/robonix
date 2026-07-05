@@ -1,5 +1,19 @@
 [
   {
+    "run_id": "28745071127",
+    "generated_on": "2026-07-05T23:16:32+08:00",
+    "title": "ci(webots): run PR auto tests from trusted workflow",
+    "result": "PASS",
+    "score": "100",
+    "scenarios": "15/15",
+    "event": "push",
+    "workflow": "Webots Integration Tests",
+    "actor": "enkerewpo",
+    "commit": "6c707c20417fc1a686acc4d3b07c8c12b6ed90b4",
+    "pr_number": "",
+    "url": "runs/28745071127/"
+  },
+  {
     "run_id": "28744681450",
     "generated_on": "2026-07-05T23:01:54+08:00",
     "title": "ci(webots): restrict trusted test triggers",

@@ -1,5 +1,19 @@
 [
   {
+    "run_id": "28738193899",
+    "generated_on": "2026-07-05T18:55:25+08:00",
+    "title": "ci(webots): tighten scenario assertions and report viewer",
+    "result": "PASS",
+    "score": "100",
+    "scenarios": "15/15",
+    "event": "push",
+    "workflow": "Webots Integration Tests",
+    "actor": "enkerewpo",
+    "commit": "d232e75ab404ae985db0328912e8f2208f54779b",
+    "pr_number": "",
+    "url": "runs/28738193899/"
+  },
+  {
     "run_id": "28736633273",
     "generated_on": "2026-07-05T18:23:56+08:00",
     "title": "ci(webots): cache docker bases and embed report log viewer",

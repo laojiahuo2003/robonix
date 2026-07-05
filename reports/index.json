@@ -1,5 +1,19 @@
 [
   {
+    "run_id": "28732991332",
+    "generated_on": "2026-07-05T15:37:14+08:00",
+    "title": "docs(system): align README files with current runtime",
+    "result": "FAIL",
+    "score": "87",
+    "scenarios": "13/15",
+    "event": "push",
+    "workflow": "Webots Integration Tests",
+    "actor": "enkerewpo",
+    "commit": "c4398269005d84e3e3bdd8e99b3fd0e6838bd131",
+    "pr_number": "",
+    "url": "runs/28732991332/"
+  },
+  {
     "run_id": "28732698436",
     "generated_on": "2026-07-05T15:19:04+08:00",
     "title": "feat(scene): VLM-primary scene graph + stable object identity",

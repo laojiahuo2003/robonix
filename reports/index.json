@@ -1,5 +1,19 @@
 [
   {
+    "run_id": "28732698436",
+    "generated_on": "2026-07-05T15:19:04+08:00",
+    "title": "feat(scene): VLM-primary scene graph + stable object identity",
+    "result": "FAIL",
+    "score": "93",
+    "scenarios": "14/15",
+    "event": "issue_comment",
+    "workflow": "Robonix CI Bot",
+    "actor": "enkerewpo",
+    "commit": "630e367bbb3212a5948ce60dbe5e5a207f00ebb7",
+    "pr_number": "116",
+    "url": "runs/28732698436/"
+  },
+  {
     "run_id": "28714947294",
     "generated_on": "2026-07-05T02:17:08+08:00",
     "title": "Merge pull request #115 from syswonder/feat/remote-voice-liaison-demo",

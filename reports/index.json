@@ -1,5 +1,19 @@
 [
   {
+    "run_id": "28735568823",
+    "generated_on": "2026-07-05T17:03:49+08:00",
+    "title": "28735568823",
+    "result": "NO DATA",
+    "score": "0",
+    "scenarios": "0/0",
+    "event": "push",
+    "workflow": "Webots Integration Tests",
+    "actor": "enkerewpo",
+    "commit": "",
+    "pr_number": "",
+    "url": "runs/28735568823/"
+  },
+  {
     "run_id": "28735351270",
     "generated_on": "2026-07-05T17:03:09+08:00",
     "title": "ci(webots): prewarm scene CLIP weights before start",

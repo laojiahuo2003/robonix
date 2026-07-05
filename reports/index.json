@@ -1,5 +1,19 @@
 [
   {
+    "run_id": "28740587145",
+    "generated_on": "2026-07-05T20:29:05+08:00",
+    "title": "ci(webots): allocate free display slots",
+    "result": "PASS",
+    "score": "100",
+    "scenarios": "15/15",
+    "event": "push",
+    "workflow": "Webots Integration Tests",
+    "actor": "enkerewpo",
+    "commit": "03528d89c627431b7469624a49f9ee4239070603",
+    "pr_number": "",
+    "url": "runs/28740587145/"
+  },
+  {
     "run_id": "28740374466",
     "generated_on": "2026-07-05T20:15:48+08:00",
     "title": "feat(scene): VLM-primary scene graph + stable object identity",

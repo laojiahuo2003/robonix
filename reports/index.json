@@ -1,5 +1,19 @@
 [
   {
+    "run_id": "28762573136",
+    "generated_on": "2026-07-06T09:55:20+08:00",
+    "title": "feat(capabilities): add hand primitive contracts and IDL for dexterous hand",
+    "result": "PASS",
+    "score": "100",
+    "scenarios": "15/15",
+    "event": "issue_comment",
+    "workflow": "Robonix CI Bot",
+    "actor": "enkerewpo",
+    "commit": "47426ba469fb9fcce8bffca8f97ca763952b7059",
+    "pr_number": "119",
+    "url": "runs/28762573136/"
+  },
+  {
     "run_id": "28745071127",
     "generated_on": "2026-07-05T23:16:32+08:00",
     "title": "ci(webots): run PR auto tests from trusted workflow",

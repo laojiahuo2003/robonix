@@ -1,0 +1,15 @@
+manifestVersion: 1
+package:
+  name: robonix.service.client_gateway
+  version: 0.1.0
+  vendor: robonix
+  description: HTTP gateway for Robonix Studio, Perception and chassis teleoperation.
+  license: MulanPSL-2.0
+build: bash scripts/build.sh
+start: bash scripts/start.sh
+stop: |
+  docker exec "${ROBONIX_SIM_CONTAINER:-robonix_tiago_sim}" \
+    pkill -TERM -f '^rbnx-build/venv/bin/python -m client_gateway.main$' 2>/dev/null || true
+capabilities:
+  - name: robonix/lifecycle/driver
+    transport: grpc

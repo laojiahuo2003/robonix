@@ -28,6 +28,8 @@ from .rendering import (
 )
 
 log = logging.getLogger(__name__)
+# Public SDK connect_channel() uses a shared 30-second preparation deadline.
+SDK_CONNECT_TIMEOUT_S = 30
 RGB = "robonix/primitive/camera/rgb"
 ODOM = "robonix/primitive/chassis/odom"
 TWIST = "robonix/primitive/chassis/twist_in"
@@ -286,7 +288,7 @@ class Instance:
             if binding.kind == "twist" and binding.limits:
                 result["limits"] = binding.limits.model_dump()
             if binding.kind == "move":
-                result["invoke_timeout_s"] = self.config.action_timeout_s + 2 * self.config.discovery_timeout_s + 2
+                result["invoke_timeout_s"] = self.config.action_timeout_s + SDK_CONNECT_TIMEOUT_S + self.config.discovery_timeout_s + 2
                 result["steps"] = {
                     "forward_m": self.config.move_step_m,
                     "rotate_deg": self.config.turn_step_deg,
@@ -297,7 +299,7 @@ class Instance:
             result["action_kind"] = binding.kind
             result["invoke_timeout_s"] = (
                 self.config.query_timeout_s
-            ) + 2 * self.config.discovery_timeout_s + 2
+            ) + SDK_CONNECT_TIMEOUT_S + self.config.discovery_timeout_s + 2
             result["read_only"] = True
             result["request_fields"] = [
                 {"name": field.name, "type": field.type_name,
@@ -414,7 +416,6 @@ class Capabilities:
         return self.atlas.connect_channel(
             consumer_id=self.consumer_id, provider_id=binding.provider_id,
             contract_id=binding.contract_id, transport=binding.transport,
-            timeout=self.config.discovery_timeout_s,
         )
 
     def refresh(self):

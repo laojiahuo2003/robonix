@@ -54,7 +54,7 @@ class Atlas:
     def query(self, **kwargs):
         return self.providers
 
-    def connect_channel(self, **kwargs):
+    def connect_channel(self, *, consumer_id, provider_id, contract_id, transport):
         channel = RecordingChannel([])
         self.channels.append(channel)
         return channel
@@ -67,6 +67,7 @@ def test_invoke_splits_query_and_action_timeouts():
     caps.refresh()
     catalog = caps.catalog()
     query = catalog["queries"][0]
+    assert query["invoke_timeout_s"] == 35.5
     assert "rpcs" not in catalog
     caps.invoke(query["id"], {})
     assert atlas.channels[0].calls == [2.5]

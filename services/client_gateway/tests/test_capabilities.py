@@ -21,7 +21,6 @@ from robonix_api.atlas_types import Capability, CapabilityProvider, ContractDesc
 
 class FakeChannel:
     channel_id = "test"
-    is_async = False
 
     def __init__(self):
         self.closed = False

@@ -16,7 +16,6 @@ from robonix_api.atlas_types import (
 
 @dataclass
 class RecordingChannel:
-    is_async = False
     calls: list[float | None]
 
     def subscribe(self, callback):

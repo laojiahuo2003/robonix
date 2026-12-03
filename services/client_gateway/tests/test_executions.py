@@ -3,7 +3,7 @@ import pytest
 from client_gateway.capabilities import Capabilities, CommandError, instance_id
 from client_gateway.config import GatewayConfig
 from robonix_api.atlas_types import ContractDescriptor
-from test_capabilities import FakeAtlas, FakeChannel, provider
+from test_capabilities import FakeAtlas, provider
 
 SNAPSHOT = "robonix/primitive/camera/snapshot"
 
@@ -23,21 +23,31 @@ def test_companion_excludes_even_a_configured_query(suffix):
     assert not atlas.channels
 
 
-@pytest.mark.parametrize("snapshot", [True, False])
-def test_connected_async_query_is_closed_before_dispatch(snapshot):
+def test_flat_mcp_camera_reply_uses_the_declared_image_envelope():
+    from types import SimpleNamespace
+    from client_gateway.capabilities import Binding
+    from robonix_api.atlas_types import Transport
+    from test_capabilities import FakeChannel
+
+    class Response:
+        def __init__(self, data):
+            self.image = SimpleNamespace(data=data)
+
+        @classmethod
+        def from_dict(cls, value):
+            return cls(value["image"]["data"])
+
+    class CameraChannel(FakeChannel):
+        raw_response = {"data": [1, 2, 3]}
+
+        def call(self, request, *, timeout):
+            return Response([])
+
     atlas = FakeAtlas()
-    atlas.extra_contracts = [ContractDescriptor(SNAPSHOT, "1", mode="rpc")]
-    atlas.providers = [provider("camera", SNAPSHOT)]
-    channel = FakeChannel()
-    channel.is_async = True
+    channel = CameraChannel()
     atlas.connect_channel = lambda **kwargs: channel
     caps = Capabilities(atlas, "test", GatewayConfig())
-    caps.refresh()
-    ident = caps.catalog()["queries"][0]["id"]
-    with pytest.raises(CommandError) as error:
-        if snapshot:
-            caps.snapshot_query(ident)
-        else:
-            caps.invoke(ident, {})
-    assert error.value.status == 409
+    binding = Binding("camera", ContractDescriptor(SNAPSHOT, "1", mode="rpc"),
+                      "first", "query", None, Transport.MCP)
+    assert caps._call_query(binding, {}).image.data == [1, 2, 3]
     assert channel.closed

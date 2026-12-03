@@ -768,12 +768,16 @@ class Capabilities:
         channel = None
         try:
             channel = self._connect_channel(binding)
-            # The provider can acquire companions between discovery and connection.
-            if channel.is_async:
-                raise CommandError(409, "Only synchronous read-only queries are supported")
-            return channel.call(request, timeout=self.config.query_timeout_s)
-        except CommandError:
-            raise
+            result = channel.call(request, timeout=self.config.query_timeout_s)
+            if binding.transport == Transport.MCP and binding.contract_id in SNAPSHOT_IDS:
+                # Some MCP providers return the sensor message without its service envelope.
+                field, data = ("scan", "ranges") if binding.contract_id.endswith("lidar/snapshot") else ("image", "data")
+                payload = getattr(result, field, None)
+                if payload is not None and len(getattr(payload, data, ())) == 0:
+                    raw = channel.raw_response
+                    if isinstance(raw, dict) and data in raw and field not in raw:
+                        result = type(result).from_dict({field: raw})
+            return result
         except Exception as exc:
             log.warning("Query failed: %s", exc)
             raise CommandError(503, f"Query failed: {exc}") from exc

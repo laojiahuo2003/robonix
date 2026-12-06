@@ -67,18 +67,28 @@ def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--atlas", default="127.0.0.1:50051")
     parser.add_argument("--gateway", default="")
-    parser.add_argument("--timeout", type=float, default=5.0)
+    parser.add_argument("--timeout", type=float, default=5.0,
+                        help="Discovery, HTTP and close timeout in seconds. Channel preparation uses the SDK deadline.")
     parser.add_argument("--json", action="store_true")
     parser.add_argument("--include-driver", action="store_true",
                         help="also prepare lifecycle Driver channels")
     args = parser.parse_args()
 
+    import grpc
     from robonix_api.atlas import _Atlas
     from robonix_api.atlas_types import LifecycleState, Transport
 
     atlas = _Atlas(args.atlas)
-    contracts = {c.id: c for c in atlas.list_contracts("", timeout=args.timeout, strict=True)}
-    providers = atlas.query(timeout=args.timeout, strict=True)
+    try:
+        contracts = {c.id: c for c in atlas.list_contracts("", timeout=args.timeout, strict=True)}
+        providers = atlas.query(timeout=args.timeout, strict=True)
+    except grpc.RpcError as exc:
+        detail = f"Atlas discovery failed: {exc.code().name}: {exc.details()}"
+        if args.json:
+            print(json.dumps({"atlas": args.atlas, "error": detail}))
+        else:
+            print(detail, file=sys.stderr)
+        return 1
     catalog = fetch_catalog(args.gateway, args.timeout) if args.gateway else None
     in_catalog = catalog_pairs(catalog) if catalog is not None else set()
 
@@ -114,7 +124,6 @@ def main() -> int:
                     provider_id=provider.id,
                     contract_id=capability.contract_id,
                     transport=transport,
-                    timeout=args.timeout,
                 )
             except ModuleNotFoundError as exc:
                 row.status = "FAIL"

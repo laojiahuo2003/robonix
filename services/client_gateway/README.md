@@ -29,11 +29,12 @@ target a trusted personal LAN and have no general user-login layer.
 
 ## Studio Links
 
-Packages declare entries in `package_manifest.yaml` under `visualization.links`.
-`rbnx` aggregates enabled packages into Gateway's `fixed_links`, associates each
-with its deployed provider ID and rejects duplicate package/name pairs. Links
-follow provider availability. Gateway retains the last confirmed directory
-while Atlas is unreachable. This package ships no built-in smoke Link.
+Packages declare their Studio entries under `visualization.links` in their
+package manifests. During deployment, `rbnx boot` collects those declarations
+and associates them with the corresponding Atlas providers. Deployment-owned
+entries can also be added under `fixed_links` in the Gateway service config.
+Set `provider_id` on a fixed Link to make it follow provider availability.
+Gateway retains the last confirmed directory while Atlas is unreachable.
 
 HTTP pages support Direct and Proxy access. Gateway derives `direct_url` from
 the registered upstream scheme, port and path; loopback/wildcard hosts use the

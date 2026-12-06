@@ -44,7 +44,7 @@ class Atlas:
             ),
         )]
 
-    def list_contracts(self, prefix):
+    def list_contracts(self, prefix, *, strict, timeout):
         return [
             ContractDescriptor("robonix/system/demo/list_things", "1", mode="rpc"),
             ContractDescriptor("robonix/system/demo/do_thing", "1", mode="rpc"),

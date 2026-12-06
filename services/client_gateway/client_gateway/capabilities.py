@@ -6,6 +6,7 @@ import json
 import logging
 import math
 import time
+from concurrent.futures import ThreadPoolExecutor
 from uuid import uuid4
 from dataclasses import dataclass
 from threading import Event, Lock, RLock, Thread
@@ -365,8 +366,9 @@ class Capabilities:
         self.controls = Controls()
 
     def _discover(self) -> tuple[dict[str, Binding], dict[str, str]]:
-        contracts = {c.id: c for c in self.atlas.list_contracts("")}
-        providers = self.atlas.query()
+        timeout = self.config.discovery_timeout_s
+        contracts = {c.id: c for c in self.atlas.list_contracts("", strict=True, timeout=timeout)}
+        providers = self.atlas.query(strict=True, timeout=timeout)
         bindings = {}
         registrations = {}
         for provider in providers:
@@ -573,12 +575,15 @@ class Capabilities:
                     self.controls.stop(entry)
 
     async def monitor_controls(self, stop):
-        while not stop.is_set():
-            await asyncio.to_thread(self.expire_controls)
-            try:
-                await asyncio.wait_for(stop.wait(), timeout=0.05)
-            except asyncio.TimeoutError:
-                continue
+        # A quiet server stream can hold a default executor worker indefinitely.
+        loop = asyncio.get_running_loop()
+        with ThreadPoolExecutor(max_workers=1, thread_name_prefix="gateway-watchdog") as executor:
+            while not stop.is_set():
+                await loop.run_in_executor(executor, self.expire_controls)
+                try:
+                    await asyncio.wait_for(stop.wait(), timeout=0.05)
+                except asyncio.TimeoutError:
+                    continue
 
     async def run(self, stop: asyncio.Event):
         controls = asyncio.create_task(self.monitor_controls(stop))

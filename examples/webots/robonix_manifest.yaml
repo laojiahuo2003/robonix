@@ -122,6 +122,9 @@ primitive:
 
 # after booted all the primitives, start the services
 service:
+  - name: client_gateway
+    path: ../../services/client_gateway
+    config: {}
   # ── Memory services (two parallel backends) ──────────────────────────
   # Memgraph (Scribe Mem) — structured CKG memory (BM25 + Embedding).
   # Contracts: robonix/service/memory/{remember,hybrid_search,promote}

@@ -7,9 +7,8 @@ the running Webots container, generated Python types and its ROS 2 environment.
 ## Deployment startup
 
 Start `examples/webots/sim/start.sh`, then `examples/webots/boot.sh` in another
-terminal. The deployment supplies Gateway's configuration, aggregated package
-Links and optional controller limits; unconfigured controllers use the Gateway
-defaults. A separate `rbnx start` does not aggregate Links.
+terminal. Configure fixed Links and controller limits under the `client_gateway` service
+in the deployment manifest. The Webots example uses the Gateway defaults.
 The Gateway package itself declares no smoke page.
 
 ## Isolated startup

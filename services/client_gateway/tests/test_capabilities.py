@@ -1,4 +1,7 @@
+import asyncio
 import io
+import threading
+from concurrent.futures import ThreadPoolExecutor
 import struct
 import math
 from array import array
@@ -44,7 +47,7 @@ class FakeAtlas:
         self.extra_contracts = []
         self.missing_types = set()
 
-    def list_contracts(self, prefix):
+    def list_contracts(self, prefix, *, strict, timeout):
         if self.failed:
             raise TimeoutError()
         contracts = [
@@ -85,6 +88,37 @@ def image(rgb):
 
 
 class TestCapabilities(unittest.IsolatedAsyncioTestCase):
+    async def test_watchdog_stops_while_default_executor_is_busy(self):
+        atlas = FakeAtlas()
+        atlas.providers = [provider("base", TWIST)]
+        caps = Capabilities(atlas, "test", GatewayConfig(command_timeout_s=0.2))
+        self.addCleanup(caps.close)
+        caps.refresh()
+        loop = asyncio.get_running_loop()
+        loop.set_default_executor(ThreadPoolExecutor(max_workers=1))
+        release = threading.Event()
+        started = asyncio.Event()
+
+        def wait_for_stream_item():
+            loop.call_soon_threadsafe(started.set)
+            release.wait()
+
+        busy = loop.run_in_executor(None, wait_for_stream_item)
+        stop = asyncio.Event()
+        monitor = asyncio.create_task(caps.monitor_controls(stop))
+        try:
+            await asyncio.wait_for(started.wait(), timeout=1)
+            caps.publish(instance_id("base", TWIST), 0.1, 0, "test")
+            commands = atlas.channels["base", TWIST][0].commands
+            deadline = loop.time() + 1
+            while len(commands) < 2 and loop.time() < deadline:
+                await asyncio.sleep(0.01)
+            self.assertEqual([cmd["linear"]["x"] for cmd in commands], [0.1, 0.0])
+        finally:
+            release.set()
+            stop.set()
+            await asyncio.gather(busy, monitor)
+
     async def test_lateral_commands_require_configured_limit_and_watchdog_stops_all_axes(self):
         atlas = FakeAtlas()
         atlas.providers = [provider("omni", TWIST), provider("diff", TWIST)]
